@@ -234,12 +234,11 @@ display:grid;
 grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
 gap:25px;
 }
-
 .card{
 background:#111;
 padding:25px;
 border-radius:15px;
-border:1px solid #222;
+border:1.5px solid #00ff88;
 transition:.4s;
 text-align:center;
 }
@@ -287,7 +286,7 @@ gap:25px;
 background:#111;
 padding:25px;
 border-radius:15px;
-border:1px solid #222;
+border:1.5px solid #00ff88;
 transition:.4s;
 text-align:center;
 }
@@ -360,4 +359,25 @@ justify-content:center;
 nav{
 display:none;
 }
+}
+/* Education */
+
+.education-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.edu-card{
+background:#111;
+padding:25px;
+border-radius:15px;
+border:1.5px solid #00ff88;
+transition:.4s;
+text-align:center;
+}
+
+.edu-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00ff88;
 }
